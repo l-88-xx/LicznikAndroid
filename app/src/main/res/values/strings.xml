@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Licznik</string>
+    <string name="button_inc">Zwiększ</string>
+    <string name="button_dec">Zmniejsz</string>
+    <string name="button_zero">Zeruj</string>
+    <string name="button_set">Ustaw</string>
+    <string name="hint_number">Podaj liczbę</string>
+</resources>
